@@ -9,4 +9,5 @@
   - [Final Web View](https://github.com/codestates/RoyalDiary-client/wiki/Final-Web-View)
   - [API](https://github.com/codestates/RoyalDiary-client/wiki/API)
   - [FlowChart](https://github.com/codestates/RoyalDiary-client/wiki/FlowChart)
+  - [Stacks](https://github.com/codestates/RoyalDiary-server/wiki/7.%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [기술 레퍼런스](https://github.com/codestates/RoyalDiary-client/wiki/%EA%B8%B0%EC%88%A0-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
